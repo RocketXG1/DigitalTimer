@@ -9,10 +9,7 @@ import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.EditText
-import android.widget.NumberPicker
-import android.widget.TimePicker
-
+import android.widget.Spinner
 class fragment_SetAlarm : Fragment() {
 
 
@@ -70,6 +67,14 @@ class fragment_SetAlarm : Fragment() {
         return inflater.inflate(R.layout.fragment__set_alarm, container, false)
     }
 
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+
+        view.findViewById<Spinner>(R.id.ID_OutputSelector1).setSelection(2)
+        view.findViewById<Spinner>(R.id.ID_OutputSelector2).setSelection(2)
+        view.findViewById<Spinner>(R.id.ID_OutputSelector3).setSelection(2)
+    }
+}
     override fun onActivityCreated(savedInstanceState: Bundle?) {
         super.onActivityCreated(savedInstanceState)
 
